@@ -1,0 +1,125 @@
+type: ItemTurret
+
+health: 550
+size: 3
+range: 160
+reload: 60
+recoil: 1
+ammoPerShot: 3
+maxAmmo: 15
+
+targetAir: false
+targetGround: true
+
+shoot: {
+  shots: 3
+  shotDelay: 25
+  firstShotDelay: 120
+}
+inaccuracy: 7
+shootY: -2
+
+shootSound: shootBig
+
+consumes: {
+  power: 2
+}
+
+ammoTypes: {
+#Stats
+  zinc: {
+    type: ArtilleryBulletType
+    damage: 75
+    speed: 4
+    lifetime: 40
+    width: 15
+    length: 25
+    backColor: "849db7"
+    frontColor: "9cb1c7"
+    hitEffect: explosion
+    ammoMultiplier: 1
+
+    splashDamage: 50
+    splashDamageRadius: 24
+#Trail
+    trailMult: 1.5
+    trailSize: 8.0
+    trailColor: "849db7"
+#Effects
+    despawnEffect: {
+    type: WaveEffect
+    particles: 1
+    lifetime: 30
+    sizeFrom: 0
+    sizeTo: 30
+    colorFrom: "849db7"
+    colorTo: "849db700"
+    }
+  }
+  brass: {
+       type: ArtilleryBulletType
+    damage: 150
+    speed: 4
+    lifetime: 40
+    width: 15
+    length: 25
+    backColor: "d8ad51"
+    frontColor: "b88a26"
+    hitEffect: explosion
+    ammoMultiplier: 1
+
+    splashDamage: 100
+    splashDamageRadius: 24
+#Trail
+    trailMult: 1.5
+    trailSize: 8.0
+    trailColor: "b98518"
+#Effects
+    despawnEffect: {
+    type: WaveEffect
+    particles: 1
+    lifetime: 30
+    sizeFrom: 0
+    sizeTo: 30
+    colorFrom: "d4a33b"
+    colorTo: "d4a33b9e"
+    }
+  }
+}
+
+
+drawer: {
+  type: DrawTurret
+  basePrefix: rampage-
+  parts: [
+    {
+    type: regionPart
+    suffix: "-side"
+    mirror: true
+    progress: warmup
+    heatProgress: warmup
+    moveX: 2
+    heatColor: ff0084ea
+    }
+  ]
+}
+category: turret
+requirements: [
+  brass/75
+  zinc/100
+  aluminium/230
+]
+research: {
+parent: tesla
+requirements: [
+  brass/750
+  zinc/1000
+  aluminium/1500
+]
+objectives: [
+{
+type: SectorCapture
+preset: jagged-cave
+}
+]
+}

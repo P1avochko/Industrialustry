@@ -1,0 +1,19 @@
+type: Duct
+
+health: 100
+speed: 6
+
+category: distribution
+requirements: [
+  iron/1
+  aluminium/2
+]
+research: {
+  parent: copper-transport-pipe
+  requirements: [
+    iron/50
+    aluminium/100
+  ]
+}
+bridgeReplacement: mechanical-bridge
+junctionReplacement: mechanical-junction

@@ -1,0 +1,6 @@
+type: OreBlock
+name: Iron ore 
+itemDrop: iron
+variants: 3
+color: B7410E
+hardness: 2

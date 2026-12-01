@@ -1,0 +1,37 @@
+type: PayloadLoader
+
+health: 380
+size: 3
+
+maxBlockSize: 3
+itemsLoaded: 5
+liquidsLoaded: 50
+loadTime: 5
+itemCapacity: 25
+liquidCapacity: 100
+consumes: {
+  power: 1
+}
+
+category: units
+requirements: [
+  zinc/25
+  icopper/150
+  iron/35
+  aluminium/75
+]
+research: {
+  parent: cargo-conveyor
+  requirements: [
+    zinc/ 350
+    icopper/1500
+    iron/550
+    aluminium/850
+  ]
+  objectives: [
+  {
+  type: OnSector
+  preset: crossing
+  }
+  ]
+}

@@ -1,0 +1,22 @@
+type: pump
+
+size: 1
+health: 40
+pumpAmount: 0.2
+liquidCapacity: 24
+squareSprite: false
+
+category: liquid
+requirements: [
+  zinc/5
+  aluminium/15
+  icopper/25
+]
+research: {
+  parent: tube
+  requirements: [
+    zinc/300
+    aluminium/430
+    icopper/550
+  ]
+}

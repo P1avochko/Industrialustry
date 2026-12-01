@@ -1,0 +1,16 @@
+name: "industrialustry"
+displayName: "Industrialustry"
+author: "P1avochka"
+description: '''Industrialustry is a mod created from scratch, without any prior knowledge of coding or drawing.
+As of now, the mod adds:
+- 52 blocks; 
+- three classes of Tier 1 units;
+- 5 "usable" items;
+- 2 gas;
+- 1 liquid;
+- 6 sectors.
+The mod is currently in heavy development, and the creator is actively honing their coding and spriting skills.
+As a result, the gameplay — while limited — is nonetheless enjoyable.
+'''
+version: "0.1"
+minGameVersion: "146"

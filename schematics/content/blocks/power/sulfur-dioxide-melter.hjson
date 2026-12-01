@@ -1,0 +1,67 @@
+type: ConsumeGenerator
+
+size: 3
+health: 550
+
+hasLiquids: true
+hasPower: true
+outputsPower: true
+squareSprite: false
+
+powerProduction: 5
+
+consumes: {
+  liquids: [
+    sulfur-dioxide/0.3
+  ]
+}
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: "-bottom"
+    }
+    {
+      type: DrawLiquidTile
+      drawLiquid: sulfur-dioxide
+      padding: 3
+    }
+    {
+      type: DrawRegion
+      suffix: "-rotator"
+      rotate: 90
+      rotateSpeed: 2
+    }
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawCrucibleFlame
+      flameRad: 1
+      circleSpace: 0.5
+      particleSize: 1.2
+    }
+  ]
+}
+category: power
+requirements: [
+  icopper/75
+  aluminium/50
+  zinc/30
+]
+research: {
+  parent: underground-turbine
+  requirements: [
+    icopper/1250
+    aluminium/850
+    zinc/500
+  ]
+  objectives: [
+  {
+  type: OnSector
+  preset: jagged-cave
+  }
+  ]
+}

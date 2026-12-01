@@ -1,0 +1,25 @@
+type: GenericCrafter
+name: "Furnace"
+description: "."
+size: 2
+health: 150
+
+hasItems: true
+itemCapacity: 10
+
+consumes: { 
+  items: [
+    Quartz/2 
+    sulfur/1 
+    ] 
+  }
+outputItems: [
+  Glass/1 
+  ]
+
+category: crafting
+requirements: [
+  icopper/50 
+  zinc/40
+  Quartz/25
+]

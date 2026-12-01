@@ -1,0 +1,37 @@
+type: constructor
+
+health: 300
+size: 3 
+
+hasPower: true
+consumes: {
+  power: 2
+}
+buildSpeed: 1
+filter: [
+  icopper-wall,
+  icopper-wall-large,
+  iron-wall,
+  iron-wall-large,
+]
+maxBlockSize: 2
+category: units
+requirements: [
+  iron/75
+  brass/80
+  aluminium/150
+]
+research: {
+parent: assault-constructor
+requirements: [
+  aluminium/1500
+  iron/550
+  brass/780
+]
+objectives: [
+  {
+  type: OnSector
+  preset: crossing
+  }
+  ]
+  }

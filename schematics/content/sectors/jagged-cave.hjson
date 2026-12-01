@@ -1,0 +1,15 @@
+type: SectorPreset
+
+planet: octanium
+sector: 167
+thread: 5
+
+research: {
+  parent: mossy-channels
+  objectives: [
+    {
+      type: SectorComplete
+      preset: mossy-channels
+    }
+  ]
+}

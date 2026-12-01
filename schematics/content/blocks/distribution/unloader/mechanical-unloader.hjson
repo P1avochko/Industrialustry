@@ -1,0 +1,26 @@
+type: Unloader
+
+health: 120
+size: 1
+speed: 3.5
+
+category: distribution
+requirements: [
+  iron/15
+  zinc/5
+  aluminium/10
+]
+research: {
+  parent: smart-transport-pipe
+  requirements: [
+    iron/750
+    zinc/250
+    aluminium/500
+  ]
+  objectives: [
+    {
+      type: research
+      content: warehouse
+    }
+  ]
+}

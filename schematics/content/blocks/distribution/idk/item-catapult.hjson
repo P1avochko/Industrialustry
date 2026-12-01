@@ -1,0 +1,26 @@
+type: MassDriver
+
+health: 450
+size: 2
+itemCapacity: 35
+range: 180
+reload: 60
+squareSprite: false
+
+consumes: {
+  power: 1.5
+}
+category: distribution
+requirements: [
+  iron/35
+  zinc/20
+  icopper/85
+]
+research: {
+  parent: smart-transport-pipe
+  requirements: [
+    iron/800
+    zinc/600
+    icopper/1400
+  ]
+}

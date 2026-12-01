@@ -1,0 +1,49 @@
+type: legs
+
+health: 400
+speed: 1.3
+armor: 6
+hitSize: 10
+
+legCount: 4
+legLength: 10
+legSpeed: 0.1
+legGroupSize: 2
+allowLegStep: true
+hovering: true
+
+weapons: [
+  {
+    name: strider-wpn 
+    reload: 45
+    mirror: true
+    x: 0
+    y: 0
+    shootX: 4.5
+    shootY: 3.5
+    bullet: {
+      type: BasicBulletType
+      damage: 50
+      width: 8
+      heigth: 4
+      lifeTime: 20
+      speed: 4
+
+      fragBullets: 6
+      fragCone: 180
+      FragVelocityMin: 0.1
+      FragVelocityMax: 0.5 
+
+      fragBullet: {
+        type: LightningBulletType
+        damage: 2
+        lightningLength: 5
+        lightningLengthRand: 2
+        lightningColor: "7dc4ff"
+      }
+    }
+  }
+]
+
+research: spooder-constructor
+researchCostMultiplier: 0

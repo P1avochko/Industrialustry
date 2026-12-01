@@ -1,0 +1,15 @@
+type: Junction
+
+health: 30
+speed: 28
+capacity: 6
+category: distribution
+requirements: [
+  icopper/5
+]
+research: {
+  parent: copper-transport-pipe
+  requirements: [
+    icopper/30
+  ]
+}

@@ -1,0 +1,25 @@
+type: PowerNode
+
+size: 1
+health: 90
+
+laserRange: 8
+maxNodes: 15
+squareSprite: false
+
+laserColor1: 99b8d8
+laserColor2: 3973ae
+
+category: power
+requirements: [
+  aluminium/5
+  zinc/2
+  iron/3
+]
+research: {
+  requirements: [
+    aluminium/250
+    zinc/100
+    iron/150
+  ]
+}

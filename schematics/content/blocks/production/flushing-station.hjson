@@ -1,0 +1,76 @@
+type: GenericCrafter
+
+health: 680
+size: 4
+
+hasItems: false
+liquidCapacity: 60
+
+consumes: {
+  power: 2
+    liquids: [
+      sulfur-dioxide/0.30
+      water/0.5
+    ]
+}
+
+outputLiquid: natural-gas/0.4
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: "-bottom0"
+    }
+    {
+      type: DrawLiquidTile
+      drawLiquid: sulfur-dioxide
+      padding: 2
+    }
+    {
+      type: DrawRegion
+      suffix: "-bottom1"
+    }
+    {
+      type: DrawLiquidTile
+      drawLiquid: water
+      padding: 6
+    }
+    {
+      type: DrawRegion
+      suffix: "-bottom2"
+    }
+    {
+      type: DrawLiquidTile
+      drawLiquid: natural-gas
+      padding: 9
+    }
+    {
+      type: DrawDefault
+    }
+  ]
+}
+
+squareSprite: false 
+
+category: crafting
+requirements: [
+  icopper/50
+  zinc/20 
+  brass/10
+]
+research: {
+parent: zinc-synthesizer
+  requirements: [
+    icopper/550
+    zinc/220
+    brass/110
+  ]
+  objectives: [
+  {
+  type: OnSector
+  preset: mossy-channels
+  }
+  ]
+}

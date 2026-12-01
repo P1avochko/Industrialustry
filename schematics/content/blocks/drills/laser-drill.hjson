@@ -1,0 +1,46 @@
+type: Drill
+
+health: 250
+size: 2
+
+itemCapacity: 15
+liquidCapacity: 12
+hasLiquids: true
+hasItems: true
+hesPower: true
+
+tier: 2
+drillTime: 400
+liquidBoostIntensity: 1.45
+drawMineItem: false
+consumes: {
+  power: 0.16
+  liquids: {
+  liquids: [
+    water/0.1
+  ]
+    optional: true
+    booster: true
+  }
+}
+
+category: production
+requirements: [
+  icopper/25
+  zinc/10
+  brass/5
+]
+research: {
+  parent: copper-drill
+  requirements: [
+    icopper/1000
+    zinc/500
+    brass/250
+  ]
+  objectives: [
+    {
+      type: SectorComplete
+      preset: mossy-channels
+    }
+  ]
+}

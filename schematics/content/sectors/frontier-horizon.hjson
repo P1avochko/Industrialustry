@@ -1,0 +1,14 @@
+type: SectorPreset
+
+planet: octanium
+sector: 35
+thread: 3
+research : {
+  parent: sphalerite-ridges
+  objectives: [
+    {
+      type: SectorComplete
+      preset: sphalerite-ridges
+    }
+  ]
+}

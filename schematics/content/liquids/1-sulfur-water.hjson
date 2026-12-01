@@ -1,0 +1,17 @@
+type: Liquid
+
+color: a8b856
+barColor: bcc96b
+lightColor: d4e17a40
+
+temperature: 0.65
+viscosity: 0.55
+heatCapacity: 0.35
+flammability: 0.4
+explosiveness: 0.15
+
+coolant: false
+effect: corroded
+research: {
+  parent: sulfur-dioxide
+}

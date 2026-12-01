@@ -1,0 +1,17 @@
+type: PayloadConveyor
+
+health: 150
+size: 3
+
+category: units
+requirements: [
+  iron/20
+  aluminium/30
+  icopper/50
+]
+research: assault-constructor
+researchCost: [
+  iron/150
+  aluminium/250
+  icopper/550
+]

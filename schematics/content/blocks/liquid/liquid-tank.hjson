@@ -1,0 +1,23 @@
+type: LiquidRouter
+
+health: 550
+size: 2
+hasLiquids: true
+liquidCapacity: 500
+liquidPadding: 1.8
+squareSptite: false
+
+category: liquid
+requirements: [
+  iron/50
+  icopper/150
+  aluminium/100
+]
+research: {
+  parent: tube
+  requirements: [
+    iron/750
+    icopper/1250
+    aluminium/1000
+  ]
+}

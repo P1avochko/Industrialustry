@@ -1,0 +1,25 @@
+type: AutoDoor
+
+health: 350
+size: 1
+
+category: defense
+requirements: [
+  icopper/6
+  aluminium/6
+  zinc/2
+]
+research: {
+  parent: icopper-wall
+  requirements: [
+    icopper/300
+    aluminium/300
+    zinc/100
+  ]
+  objectives: [
+    {
+      type: OnSector
+      preset: frontier-horizon
+    }
+  ]
+}
