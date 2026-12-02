@@ -1,0 +1,35 @@
+type: WallCrafter
+
+health: 215
+size: 2
+
+consumes: {
+  power: 1
+}
+
+drillTime: 120
+output: iron
+attribute: 2-iron
+
+category: production
+requirements: [
+  brass/20
+  zinc/50
+  icopper/125
+  aluminium/155
+]
+research: {
+  parent: copper-drill
+  requirements: [
+    brass/250
+    zinc/500
+    icopper/1250
+    aluminium/ 850
+  ]
+  objectives: [
+  {
+  type: OnSector
+  preset: jagged-cave
+  }
+  ]
+}

@@ -4,7 +4,7 @@ size: 3
 health: 300
 
 attribute: steam
-minEfficiency: 7
+minEfficiency: 8.99
 powerProduction: 0.2222222222222222
 squareSprite: false
 displayEfficiencyScale: 0.1111111111111111

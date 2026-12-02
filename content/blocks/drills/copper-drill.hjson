@@ -1,15 +1,27 @@
 type: Drill
-name: "Copper Drill"
-description: "Mines basic resources from ore tiles."
+
 size: 2
 health: 100
+
 itemCapacity: 10
+liquidCapacity: 6
 hasLiquids: true
+hasItems: true
+hesPower: true
 
 tier: 1
 drillTime: 800
 drawMineItem: true
-liquidBoostIntensity: 1
+liquidBoostIntensity: 1.27
+consumes: {
+  liquids: {
+  liquids: [
+    water/0.05
+  ]
+    optional: true
+    booster: true
+  }
+}
 
 category: production
 requirements: [
@@ -19,11 +31,5 @@ research: {
   parent: core-era1
   requirements: [
     icopper/50
-  ]
-  objectives: [
-    {
-      type: Produce
-      content: icopper
-    }
   ]
 }

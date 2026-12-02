@@ -5,15 +5,18 @@ health: 350
 ambientSound: loopSmelter
 ambientSoundVolume: 0.12
 
+squareSprite: false
+
 consumes: {
   power: 1
     items: [
-      sphalerite/3
+      sphalerite/2
     ]
 }
-outputItems: [
-  zinc/1
-]
+
+outputItem: zinc/1
+outputLiquid: sulfur-dioxide/0.15
+
 category: crafting
 requirements: [
   icopper/35

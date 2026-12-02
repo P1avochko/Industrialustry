@@ -1,0 +1,30 @@
+type: PayloadMassDriver
+
+health: 550
+size: 3
+range: 400
+reload: 90
+chargeTime: 60
+consumes: {
+  power: 2
+}
+category: units
+requirements: [
+  iron/65
+  zinc/40
+  brass/25
+]
+research: {
+  parent: cargo-conveyor
+  requirements: [
+    iron/750
+    zinc/550
+    brass/350
+  ]
+  objectives: [
+  {
+  type: OnSector
+  preset: crossing
+  }
+  ]
+}

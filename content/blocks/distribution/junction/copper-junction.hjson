@@ -1,9 +1,8 @@
 type: Junction
-name: "Copper Junction"
-description: "Crosses two intersecting conveyor belts."
+
 health: 30
 speed: 28
-capacity: 2
+capacity: 6
 category: distribution
 requirements: [
   icopper/5

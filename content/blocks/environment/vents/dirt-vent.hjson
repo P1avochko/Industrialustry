@@ -1,5 +1,5 @@
 type: SteamVent
-name: Dirt vent 
+
 blendGroup: dirt
 parent: dirt
 effectSpacing: 25

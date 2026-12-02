@@ -13,11 +13,11 @@ consumes: {
 plans: [
   {
     unit: vector
-    time: 1200
+    time: 2400
     requirements: [
-      brass/30
-      zinc/50
-      Glass/20
+      aluminium/30
+      icopper/50
+      brass/20
     ]
   }
 ]
@@ -25,14 +25,14 @@ plans: [
 category: units
 requirements: [
   brass/100
-  Glass/60
-  zinc/140
+  aluminium/140
+  zinc/60
   icopper/250
 ]
 research: {
   parent: assault-constructor
   requirements: [
-    Glass/450
+    aluminium/450
     brass/700
     zinc/850
     icopper/1000
@@ -40,7 +40,7 @@ research: {
   objectives: [
     {
     type: produce
-    content: Glass
+    content: zinc
     }
   ]
 }

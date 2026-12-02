@@ -9,10 +9,4 @@ temperature: 0.4
 viscosity: 0.05
 research: {
   parent: icopper
-  objectives: [
-    {
-      type: produce
-      content: natural-gas
-    }
-  ]
 }

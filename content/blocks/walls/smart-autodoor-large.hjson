@@ -1,0 +1,25 @@
+type: AutoDoor
+
+health: 1700
+size: 2
+
+category: defense
+requirements: [
+  icopper/24
+  aluminium/24
+  zinc/8
+]
+research: {
+  parent: smart-autodoor
+  requirements: [
+    icopper/1200
+    aluminium/1200
+    zinc/400
+  ]
+  objectives: [
+    {
+      type: OnSector
+      preset: frontier-horizon
+    }
+  ]
+}

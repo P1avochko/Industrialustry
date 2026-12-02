@@ -1,0 +1,23 @@
+type: ItemBridge
+health: 150
+size: 1
+
+range: 5
+transportTime: 3
+
+hasPower: false
+hasItems: true
+maxItems: 5
+category: distribution
+
+requirements: [
+  iron/3
+  aluminium/10
+]
+research: {
+  parent: speedy-transport-pipe
+  requirements: [
+    iron/150
+    aluminium/500
+    ]
+}

@@ -1,0 +1,5 @@
+type: StaticWall
+
+attributes: {
+  2-iron: 1
+}

@@ -7,5 +7,5 @@ alwaysUnlocked: true
 captureWave: 5
 
 research: {
-  parent: Core-era1
+  parent: core-era1
 }

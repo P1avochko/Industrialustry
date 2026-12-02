@@ -17,11 +17,5 @@ research: {
   parent: copper-transport-pipe
   requirements: [
     icopper/40
-  ]
-  objectives: [
-    {
-      type: Produce
-      content: icopper
-    }
-  ]
+    ]
 }

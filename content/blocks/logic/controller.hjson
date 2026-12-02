@@ -1,0 +1,29 @@
+type: LogicBlock
+
+health: 150
+size: 1
+squareSprite: false
+
+instructionsPerTick: 1
+range: 80
+
+category: logic 
+requirements: [
+  icopper/35
+  aluminium/25
+  zinc/5
+]
+research: {
+  parent: core-era1
+  requirements: [
+    icopper/1000
+    aluminium/750
+    zinc/500
+  ]
+  objectives: [
+    {
+      type: onSector
+      preset: frontier-horizon
+    }
+  ]
+}

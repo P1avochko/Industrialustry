@@ -1,0 +1,86 @@
+type: GenericCrafter
+health: 450
+size: 3
+
+hasLiquids: true
+liquidCapacity: 108
+hasItems: false
+hasPower: true
+squareSprite: false
+rotate: true
+liquidOutputDirections: [0]
+rotateDraw: false
+
+consumes: {
+power: 1
+   liquids: [
+   1-sulfur-water/0.6
+ ]
+}
+outputLiquid: sulfur-dioxide/0.3
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+  {
+  type: DrawRegion
+  suffix: "-bottom"
+  }
+  {
+  type: DrawLiquidTile
+  drawLiquid: 1-sulfur-water
+  padding: 3
+  }
+  {
+  type: DrawPistons
+  suffix: "-piston"
+  sides: 4
+  sinMag: 2
+  sinScl: 4
+  angleOffset: 90
+  lenOffset: 0
+  }
+  {
+  type: DrawRegion
+  suffix: "-topping"
+  }
+  {
+  type: DrawCrucibleFlame
+  flameRad: 1
+  circleSpace: 0.5
+  particleSize: 1.2
+  }
+  {
+  type: DrawRegion
+  }
+  {
+  type: DrawSideRegion
+  drawPlan: false
+  }
+  ]
+}
+
+category: crafting
+requirements: [
+  iron/55
+  zinc/40
+  aluminium/130
+]
+research: {
+  parent: brass-kiln
+  requirements: [
+    iron/550
+    zinc/650
+    aluminium/1450
+  ]
+  objectives: [
+  {
+  type: OnSector
+  preset: crossing
+  }
+  {
+  type: produce
+  content: 1-sulfur-water
+  }
+  ]
+}

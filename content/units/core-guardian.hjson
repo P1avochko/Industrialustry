@@ -10,6 +10,7 @@ health: 200
 armor: 1
 hitSize: 10
 lowAltitude: false
+payloadCapacity: 256
 
 canBuild: true
 buildSpeed: 0.7

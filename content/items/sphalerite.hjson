@@ -2,5 +2,5 @@ type: Item
 color: "c48d42"
 cost: 0.3
 hardness: 1
-research: aluminium
+research: icopper
 shownPlanets: [octanium]

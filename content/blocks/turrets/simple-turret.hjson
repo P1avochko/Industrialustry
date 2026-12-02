@@ -10,9 +10,8 @@ shootSound: shoot
 shoot: {
 shots: 2
 shotDelay: 15
-firstShootDelay: 15
-innacuracy: 4
 }
+inaccuracy: 4
 
 ammoTypes: {
   icopper: {
@@ -22,6 +21,7 @@ ammoTypes: {
     lifetime: 11
     width: 5
     height: 7
+    ammoMultiplier: 1
     
     fragBullets: 2
     fragCone: 120
@@ -46,6 +46,7 @@ ammoTypes: {
       height: 10
       reloadMultiplier: 1.1
       color: A9ACB6
+      ammoMultiplier: 1
 
       fragBullets: 3
       fragCone: 360
@@ -73,11 +74,5 @@ research: {
   requirements: [
     icopper/150
     aluminium/85
-  ]
-  objectives: [
-    {
-      type: Produce
-      content: icopper
-    }
   ]
 }

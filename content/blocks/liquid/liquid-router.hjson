@@ -1,5 +1,4 @@
 type: LiquidRouter
-name: Liquid conductor
 
 health: 65
 liquidCapacity: 12

@@ -1,0 +1,22 @@
+type: StorageBlock
+
+health: 350
+size: 2
+squareSprite: false
+
+itemCapacity: 100
+
+category: effect
+requirements: [
+  iron/50
+  aluminium/75
+  icopper/100
+]
+research: {
+  parent: core-era1
+  requirements: [
+    iron/1000
+    aluminium/1500
+    icopper/2000
+  ]
+}

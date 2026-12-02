@@ -1,0 +1,31 @@
+type: pump
+
+size: 2
+health: 240
+pumpAmount: 0.2
+liquidCapacity: 96
+squareSprite: false
+consumes: {
+  power: 0.5
+}
+
+category: liquid
+requirements: [
+  zinc/15
+  aluminium/65
+  iron/45
+]
+research: {
+  parent: small-pump
+  requirements: [
+    zinc/550
+    aluminium/1250
+    iron/850
+  ]
+  objectives: [
+  {
+  type: OnSector
+  preset: crossing
+  }
+  ]
+}

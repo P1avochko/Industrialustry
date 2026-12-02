@@ -12,7 +12,7 @@ shoot:{
  shots: 5
  }
 consumes: {
-  power: 8.0
+  power: 4.0
 }
 
 shootType: {
@@ -28,7 +28,7 @@ outline: false
 
 category: turret
 requirements: [
-  zinc/70
+  zinc/50
   icopper/120
   aluminium/90
 ]
@@ -38,11 +38,5 @@ research: {
     icopper/550
     zinc/400
     aluminium/475
-  ]
-  objectives: [
-    {
-      type: Produce
-      content: zinc
-    }
   ]
 }

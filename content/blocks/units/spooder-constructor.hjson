@@ -1,0 +1,37 @@
+type: UnitFactory
+
+size: 3
+health: 770
+
+consumes: {
+  power: 6.0
+  liquids: [
+    natural-gas/0.6
+  ]
+}
+
+plans: [
+  {
+    unit: strider
+    time: 3000
+    requirements: [
+      zinc/30
+      brass/30
+      iron/55
+    ]
+  }
+]
+category: units
+requirements: [
+  brass/150
+  zinc/175
+  iron/220
+]
+research: {
+  parent: specialist-constructor
+  requirements: [
+    brass/775
+    zinc/1250
+    iron/1670
+  ]
+}

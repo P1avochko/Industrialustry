@@ -1,0 +1,33 @@
+type: PowerNode
+
+size: 2
+health: 220
+
+laserRange: 50
+maxNodes: 1
+squareSprite: false
+
+laserScale: 0.7
+laserColor1: 61C0D1
+laserColor2: 3F97A6
+
+category: power
+requirements: [
+  iron/25
+  zinc/20
+  aluminium/50
+]
+research: {
+parent: extended-powernode
+requirements: [
+  iron/450
+  zinc/400
+  aluminium/1000
+]
+objectives: [
+{
+type: OnSector
+preset: crossing
+}
+]
+}

@@ -1,0 +1,80 @@
+type: ItemTurret
+
+health: 360
+size: 2
+range: 128
+rotatespeed: 10
+reload: 45
+recoil: 3
+ammoPerShot: 5
+maxAmmo: 20
+
+shoot: {
+type: ShootSpread
+spread: 10
+shots: 4
+shotDelay: 0
+}
+
+
+ammoTypes: {
+  zinc: {
+    type: BasicBulletType
+    speed: 8
+    lifetime: 16
+    damage: 50
+    knockback: 2
+    width: 18
+    height: 13
+    hitColor: "849db7"
+    backColor: "849db7"
+    frontColor: "afc2d6"
+    buildingDamageMultiplier: 0.2
+    ammoMultiplier: 5
+    sprite: white
+  }
+  iron: {
+    type: BasicBulletType
+    speed: 2
+    lifetime: 64
+    damage: 75
+    knockback: 8
+    width: 24
+    height: 20 
+    hitColor: "a85538"
+    backColor: "a85538"
+    frontColor: "e68c6d"
+    buildingDamageMultiplier: 0.01
+    reloadMultiplier: 0.8
+    ammoMultiplier: 1
+    sprite: white
+
+    fragBullets: 3
+    fragCone: 160
+    fragVelocityMin: 1
+    fragVelocityMax: 3
+    
+    fragBullet: {
+      type: BasicBulletType
+      damage: 10
+      speed: 2
+      lifetime: 4
+      width: 10
+      height: 12
+      }
+  }
+}
+
+category: turret 
+requirements: [
+  iron/200
+  zinc/150
+  aluminium/300
+]
+resarch: {
+  requirements: [
+    iron/1500
+    aluminium/2200
+    zinc/100
+  ]
+}

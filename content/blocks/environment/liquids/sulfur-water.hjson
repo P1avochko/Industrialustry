@@ -1,0 +1,8 @@
+type: Floor
+speedMultiplier: 1
+variants: 4
+liquidDrop: 1-sulfur-water
+liquidMultiplier: 0.8
+isLiquid: true
+albedo: 0.9
+supportsOverlay: true

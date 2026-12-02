@@ -22,10 +22,4 @@ research: {
     icopper/150
     aluminium/70
   ]
-  objectives: [
-    {
-    type: produce
-    content: aluminium
-    }
-  ]
 }

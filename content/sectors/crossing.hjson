@@ -1,0 +1,14 @@
+type: SectorPreset
+
+planet: octanium
+sector: 168
+thread: 3
+research: {
+parent: jagged-cave
+objectives: [
+    {
+      type: SectorComplete
+      preset: jagged-cave
+    }
+  ]
+}

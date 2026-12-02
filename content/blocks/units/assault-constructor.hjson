@@ -13,7 +13,7 @@ consumes: {
 plans: [
   {
     unit: charge
-    time: 1800
+    time: 2400
 
     requirements: [
       brass/20
@@ -34,5 +34,11 @@ research: {
     icopper/750
     zinc/600
     brass/550
+  ]
+  objectives: [
+    {
+    type: OnSector
+    preset: frontier-horizon
+    }
   ]
 }

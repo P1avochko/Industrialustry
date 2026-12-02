@@ -31,7 +31,5 @@ weapons: [
     }
   }
 ]
-research: {
-  parent: assault-constructor
-}
+research: assault-constructor
 researchCostMultiplier: 0

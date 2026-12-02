@@ -1,5 +1,5 @@
 type: OverflowGate
-name: "Copper overflow"
+
 health: 120
 
 category: distribution

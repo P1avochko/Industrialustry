@@ -1,5 +1,5 @@
 type: OverflowGate
-name: "Copper inverted overflow"
+
 invert: true
 health: 120
 

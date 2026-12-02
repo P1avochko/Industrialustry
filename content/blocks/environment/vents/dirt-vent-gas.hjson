@@ -1,5 +1,5 @@
 type: SteamVent
-name: Gas dirt vent  
+
 blendGroup: dirt
 parent: dirt
 effectSpacing: 30
@@ -24,5 +24,5 @@ effect: {
   ]
  }
  attributes: {
-  natural-gas: 1
+  gas: 1
 }

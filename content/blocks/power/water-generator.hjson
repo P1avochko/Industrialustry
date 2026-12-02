@@ -9,12 +9,12 @@ hasPower: true
 outputsPower: true
 liquidCapacity: 30
 
-powerProduction: 3.0
+powerProduction: 4
 
 consumes: {
   liquid: {
     liquid: water
-    amount: 0.1667
+    amount: 0.167
   }
 }
 

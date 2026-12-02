@@ -31,19 +31,19 @@ parts: [
 ]
 weapons: [
   {
-    name: "Vector-split"
-    x: -1
+    name: "vector2"
+    x: 0
     y: 0
-    reload: 20
-    alternate: true
+    reload: 10
     mirror: true
+    alternate: true
     rotate: true
     shootSound: lasershoot
     shootX: 5
     shootY: 1
     bullet: {
       type: BasicBulletType
-      damage: 20
+      damage: 15
       width: 5
       height: 7
       lifeTime: 60
@@ -53,6 +53,5 @@ weapons: [
     }
   }
 ]
-research: {
-  parent: Specialist-constructor
-}
+research: specialist-constructor
+researchCostMultiplier: 0

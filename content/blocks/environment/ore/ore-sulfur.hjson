@@ -3,3 +3,5 @@ name: Sulfur ore
 itemDrop: sulfur
 variants: 3
 color: d6c232
+tier: 1
+hardness: 1
